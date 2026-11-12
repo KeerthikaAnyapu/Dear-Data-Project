@@ -1,170 +1,96 @@
-🌿Sibling Garden Design System
+🌿Sibling and the Bean Stalk
 
-Event Description: Printed directly along the stem of the flower.
+WE HAVE:
 
 
 
-Type of Interaction: Determines the shape of the flower blossom.
+Event description- hover over with mouse and we can see detail of everything + event description
 
 
 
-Who Initiated: Represented by the number of leaves on the stem:
+type of interaction- categorised by colour- represents the colour of leaves
 
+allocate colour for each different interaction
 
 
-1 leaf = Initiated by You (Me)
 
+who initiated- me or her = spin left both = spin right
 
 
-2 leaves = Initiated by your Sister
 
+duration-longer = slower spin, shorter = faster spin
 
 
-Duration: Controls how tall the stem is (longer duration = taller stem).
 
+location- number of petals for each location allocated
 
 
-Location: Determines the color of the leaves.
 
+online = 2 laves
 
+house = 3 leaves
 
+outdoors = 4 leaves
 
+kitchen = 5 leaves
 
+living room = 6 leaves
 
+bedroom = 7 leaves
 
 
 
 
 
-Time of Day: Determines the color of the stem.
 
-Option A: The Sky Background / Ground Horizon
 
-Morning / Afternoon: A small, bright Sun icon rises above or sits next to the flower.
+time of day as we scroll up the items- further up stem = evening/night lower down stem = morning/afternoon
 
 
 
-Evening / Night: A small Crescent Moon or Stars float near the top of that flower's stem.
+satisfaction scale- size of flower
 
+1 = small
 
+10 = big
 
-How it works: Every flower has a tiny celestial marker right next to its blossom indicating whether the event happened in daylight or at night.
 
 
+my mood- colour half of the inside center part of petal colour
 
-Option B: The Flower Center (The "Eye" of the Blossom)
+her mood -colour other half of the inside center part of petal colour
 
-Instead of a plain round center, the center of the flower itself becomes the celestial body:
+allocate colour for each mood
 
 
 
-Sun Center: Golden yellow center with little radiating lines for daytime interactions.
+other affects-
 
+background changes so bottom (time of day related) = sunny with background day time and  sun is there in the corner with birds and bees etc
 
+night time higher up with birds and moon in corner
 
-Moon Center: Silver/pale-blue crescent shape or dark cratered circle for night/evening interactions.
 
 
+music reflects background
 
 
 
+the big long stem which is the beanstalk which the flowers r positioned on wiggles and sways and reflects the story jack and the beanstalk
 
 
 
+must be big take up screen
 
 
 
-Satisfaction / Positivity Scale: Determines which side the flower is offset to:
 
 
 
-Right side = High positivity/satisfaction
 
+task- make classes for each action eg- time of day, location etc these i will move every single one to a separate page each and call them in the main to create 100 flowers
 
 
-Left side = Lower satisfaction/conflict
 
-Bees: Swarming around any flower that scored a 10 out of 10 on satisfaction!
-
-
-
-
-
-
-
-
-
-Moods (Me \& Her): Split flower center/shape—one half represents your mood and the other half represents her mood, with colors depending on the emotional state.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Grid Layout: Arranged in neat rows and columns like a greenhouse or garden plot, complete with soil and a ground layer.
-
-
-
-Stem Height: Determined by the Duration of the interaction (longer duration = taller stem).
-
-
-
-Stem Color: Represented by the Time of Day (with cute Sun/Moon celestial markers).
-
-
-
-Leaves on Stem: Represent Who Initiated (1 leaf = You / Me, 2 leaves = Your Sister).
-
-
-
-Leaf Color: Mapped to the Location of the interaction.
-
-
-
-Flower Offset (Left/Right): Mapped to the Satisfaction Scale (Right side = high satisfaction, Left side = lower satisfaction/conflict).
-
-
-
-Bees: Swarming around any flower that scored a 10 out of 10 on satisfaction!
-
-
-
-Flower Blossom Shape: Represented by the Type of Interaction.
-
-
-
-Flower Center (Split Mood): Split down the middle—one half represents your mood, the other half represents her mood, with colors matching your emotional states.
-
-
-
-Event Description: Printed right along the stem.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+need to convert excel into csv so i can upload it into the processing page so it can extract each item and each heading and become orgnaised so coding will be easier
 
