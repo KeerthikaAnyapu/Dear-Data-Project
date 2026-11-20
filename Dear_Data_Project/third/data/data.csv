@@ -1,0 +1,101 @@
+Event,Event Description,Type of Interaction,Who Initiated,Duration (mins),Location,Time of day,Positivity Scale(1-10),My mood,Her mood
+1,Fought over food (dinner leftovers),Conflict/food,Sister,10,Kitchen,Night,2.0,Angry,entertained
+2,Laughed at childhood video,Fun,Me,15,Text / Online,Evening,10.0,Happy,happy
+3,picked from school,Favor / Help,Me,25,outdoors(bustop),Evening,9.0,calm,happy
+4,baked brownies,Shared Activity / Food,Both,100,Kitchen,Afternoon,10.0,excited,excited
+5,Complained about household chores during dinner,Vent / Gossip/Food(x3),Sister,3,Living Room,Afternoon,1.0,exhausted,annoyed
+6,went to swimming,Sport,Both,180,outdoors(swimming pool),Morning,10.0,energised,excited
+7,dressed up together,Shared Activity / help,Both,40,Bedroom,Night,9.0,happy,neutral
+8,Watched BetaSquad together while eating,Entertainment,Both,30,Kitchen,Night,10.0,Happy,happy
+9,Did homework together,shared activity/help,Both,120,Bedroom,Evening,7.0,stressed,tired
+10,Ate dinner together,food,Both,40,Kitchen,Night,9.0,energised,enerdised
+11,Complained about food at dinnertime,gossip/food,Me,15,Kitchen,Night,3.0,upset,entertained
+12,Played roblox together,Online/Entertainment,Both,75,Living Room,Night,10.0,enthusiastic,excited
+13,Tucked sister into bed and read a book,Bonding/Help,Me,20,Bedroom,Night,10.0,relaxed,sleepy
+14,Complained about showering too long,Conflict,Me,7,house,Evening,0.0,angry,upset
+15,Cooked dinner together,food,Both,35,Kitchen,Evening,9.0,happy,happy
+16,Ate dinner together,food,both,40,Kitchen,Night,9.0,calm,energised
+17,Watched a movie together,Entertainment,Both,130,Outdoors/theatre,Evening,10.0,bored,entertained
+18,Played arcade games,Fun,Both,45,Outdoors,Night,10.0,excited,excited
+19,Ate dinner together,Food,Both,40,Outdoors,Night,10.0,energised,energised
+20,picked from school,Help,Me,25,outdoors(bustop),Afternoon,9.0,calm,happy
+21,went on a walk together,Bonding/sport,Sister,100,outdoors,Evening,10.0,calm,calm
+22,Ate dinner together,food,Both,45,Kitchen,night,10.0,calm,exhausted
+23,dressed up together,Shared activity/help,Sister,30,Bedroom,Morning,7.0,happy,calm
+24,played football,Sport,Both,120,outdoors(garden),Evening,8.0,energised,energised
+25,household chores,shared activity/help,Me,30,house,Evening,6.0,annoyed,happy
+26,Ate dinner together,food,Both,40,Kitchen,night,5.0,calm,energised
+27,went to swimming,Sport,Both,195,outdoors(swimming pool),Morning,10.0,energised,exhausted
+28,household chores,Help,Me,40,house,Afternoon,5.0,annoyed,happy
+29,Ate dinner together,food(x3),Both,35,Kitchen,night,10.0,calm,happy
+30,picked from school,Help,Me,20,outdoors(bustop),Afternoon,9.0,happy,happy
+31,made a snack together,Shared activity/food,Both,15,Kitchen,Evening,10.0,excited,calm
+32,Watched BetaSquad together while eating,Entertainment/food,Both,45,Kitchen,night,10.0,satisfied,happy
+33,household chores,Help,Both,20,Living Room,night,4.0,tired,tired
+34,Tucked sister into bed and read a book,Bonding/Help,Me,15,Bedroom,night,10.0,calm,sleepy
+35,picked from school,Help,Me,25,outdoors(bustop),Afternoon,8.0,calm,tired
+36,Cooked dinner together,shared activity/food,Both,60,Kitchen,evening,10.0,satisfied,happy
+37,Did homework together,shared activity/help,Both,60,Living Room,night,8.0,tired,tired
+38,played uno together,fun/entertainment,Sister,30,Living Room,night,5.0,angry,angry
+39,Ate dinner together,food,Both,45,Kitchen,night,10.0,calm,satisfied
+40,picked from school,Help,Me,25,outdoors(bustop),Afternoon,9.0,energised,tired
+41,sorted shopping haul,shared activity,both,30,Bedroom,Evening,10.0,satisfied,happy
+42,Ate dinner together,food,Both,45,Kitchen,night,9.0,tired,tired
+43,picked from school,Help,me,25,outdoors(bustop),Afternoon,10.0,happy,energised
+44,watched movie together,entertainment,Both,120,Living Room,Afternoon,10.0,happy,happy
+45,went grocery shopping,help,Both,125,outdoors(tesco),Evening,10.0,calm,calm
+46,Ate dinner together,food (x2),Both,40,Kitchen,night,10.0,satisfied,satisfied
+47,picked from school(rainy),Help,Me,20,outdoors(bustop),Afternoon,6.0,annoyed,annoyed
+48,dropped at dance class,help,me,10,outdoors,Evening,8.0,calm,energised
+49,Cooked dinner together,food,Both,30,Kitchen,night,10.0,excited,excited
+50,Ate dinner together,food,Both,40,Kitchen,night,10.0,satisfied,satisfied
+51,Tucked sister into bed and read a book,bonding,me,30,Bedroom,night,10.0,happy,tired
+52,made breakfast for my sister,food,me,20,Kitchen,Morning,9.0,Happy,happy
+53,made lunch together,food,both,60,Kitchen,Afternoon,10.0,satisfied,satisfied
+54,cleaned house together,Help,both,35,house,Afternoon,8.0,tired,tired
+55,Ate dinner together,food,Both,45,Kitchen,night,10.0,satisfied,satisfied
+56,went to swimming,Sport,Both,180,outdoors(swimming pool),Morning,10.0,tired,tired
+57,went grocery shopping,help,Both,60,outdoors(tesco),Afternoon,7.0,calm,calm
+58,played uno together,fun/entertainment,Sister,30,Living Room,evening,9.0,happy,angry
+59,Ate dinner together,food(x3),Both,40,Kitchen,night,10.0,satisfied,satisfied
+60,Did homework together,shared activity/help,Both,90,Living Room,evening,9.0,tired,calm
+61,Played roblox together,fun/entertainment,Sister,50,Bedroom,evening,9.0,happy,angry
+62,household chores,shared activity/help,Both,20,Living Room,evening,4.0,tired,calm
+63,Ate dinner together,food,Both,45,Kitchen,night,10.0,satisfied,satisfied
+64,Did homework together,shared activity/help,Both,90,Bedroom,Afternoon,5.0,tired,calm
+65,watched movie together,entertainment,both,120,Living Room,Evening,9.0,tired,happy
+66,Ate dinner together,food,both,30,Kitchen,night,10.0,satisfied,satisfied
+67,Tucked sister into bed and read a book,bonding,Me,20,Bedroom,night,10.0,calm,sleepy
+68,watched movie together,entertainment,Both,120,Living Room,Morning,10.0,happy,happy
+69,went to dentist appointment,appointment,Both,35,outdoors(dentist),Morning,8.0,calm,calm
+70,baked brownies,fun/food,Both,60,Kitchen,Afternoon,10.0,excited,satisfied
+71,just dance,fun/bonding,Both,40,Living Room,Evening,10.0,tired,tired
+72,Ate dinner together,food(x3),Both,40,Kitchen,Night,9.0,energised,energised
+73,Did homework together,shared activity/help,Both,90,Bedroom,Morning,5.0,tired,calm
+74,household chores,shared activity/help,Me,30,house,Evening,6.0,annoyed,tired
+75,Ate dinner together,food(x3),both,45,Kitchen,night,10.0,satisfied,happy
+76,made breakfast for me,food,Sister,30,Kitchen,Morning,8.0,satisfied,calm
+77,Ate dinner together,food,Both,45,Kitchen,night,10.0,satisfied,satisfied
+78,Watched BetaSquad together,entertainment,Both,60,Bedroom,night,10.0,Happy,happy
+79,went shopping,fun/bonding,Both,180,outdoors(shopping mall),Morning,10.0,Happy,happy
+80,played table tennis,sport,Both,120,outdoors,Morning,10.0,exhausted,tired
+81,dressed up for halloween,fun,Both,45,Bedroom,Evening,10.0,Happy,happy
+82,Ate dinner together,food (x3),Both,45,Kitchen,night,8.0,calm,calm
+83,went to swimming,sport,Both,180,outdoors(swimming pool),Morning,9.0,happy,tired
+84,Did homework together,shared activity/help,Both,90,Bedroom,Afternoon,7.0,tired,calm
+85,Ate dinner together,food (x3),Both,45,Kitchen,night,8.0,satisfied,satisfied
+86,played uno together,fun/entertainment,Sister,50,Bedroom,night,9.0,happy,angry
+87,picked from school,Favor / Help,Me,25,outdoors(bustop),Afternoon,9.0,calm,happy
+88,Ate dinner together,food (x3),Both,45,Kitchen,night,10.0,satisfied,satisfied
+89,made a gift for mom,fun,Sister,60,Bedroom,night,10.0,happy,excited
+90,celebrated moms birthday together,fun,both,180,outdoors(restaurant),Evening,10.0,excited,happy
+91,Tucked sister into bed and read a book,bonding,Me,10,Bedroom,night,8.0,calm,sleepy
+92,picked from school,Favor / Help,Me,25,outdoors(bustop),Afternoon,8.0,calm,tired
+93,Did homework together,shared activity/help,Both,60,Bedroom,Afternoon,8.0,tired,calm
+94,Ate dinner together,food (x3),Both,45,Kitchen,night,9.0,satisfied,satisfied
+95,picked from school,Favor / Help,Me,25,outdoors(bustop),Afternoon,9.0,happy,happy
+96,Ate dinner together,food (x3),Both,45,Kitchen,night,10.0,satisfied,satisfied
+97,dropped at dance class,fun/sport,Sister,20,outdoors,Evening,8.0,calm,excited
+98,prepared sweets together for diwali,fun/food,me,150,Kitchen,Morning,10.0,excited,excited
+99,did mehndi together,fun,me,150,Bedroom,Evening,10.0,Happy,happy
+100,Ate dinner together,food,Both,120,Bedroom,night,10.0,Happy,happy
